@@ -1,4 +1,4 @@
-Welcome to the titans-initiative wiki!![](https://e7.pngegg.com/pngimages/551/946/png-clipart-computer-icons-web-development-software-developer-software-development-icon-design-others-angle-text.png)
+Welcome to the titans-initiative wiki!
 
 Link to CRC Cards: [CRC Cards](https://www.figma.com/design/8epqu7D53Suj27sBGhuZJh/CRC-Cards?m=dev&t=vMaSTMMptovBf79G-1)
 
