@@ -6,6 +6,8 @@
 ### Link to UI Design: [Figma UI Design](https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/Figma-basics?node-id=602-9&m=dev&t=0QShA6NKQKgEAPjW-1)
 ![](https://static.thenounproject.com/png/237522-200.png)
 
+### Link to User Stories: [User Stories](https://github.com/CMPUT301F24titans/titans-initiative/issues)
+
 ## Meeting Information:
 
 ### Tuesday, Oct 1:
