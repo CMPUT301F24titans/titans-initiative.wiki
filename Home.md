@@ -6,6 +6,10 @@
 
 ## Meeting Information:
 
+### Tuesday, Oct 1:
+* First meeting in-person.
+* Project Part 1 completed previous week.
+
 ### Tuesday, Oct. 8:
 * Created UI Design Files using Figma.
 * Organized additional in-person meeting for Oct. 10 to complete Project Part 2 requirements.
