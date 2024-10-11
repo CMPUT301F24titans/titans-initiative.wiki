@@ -37,7 +37,7 @@
 * User Stories (~90% Complete - populate in Github)
 > Action Items:
 * UI Design for Organizer (Jiahao)
-* CRC Cards (Sho)
+* CRC Cards (Sho, Abisola)
 * UI Design for Admin (Jiaqi)
 * UI Design for Entrant (Jakob)
 * User Stories (Jakob)
