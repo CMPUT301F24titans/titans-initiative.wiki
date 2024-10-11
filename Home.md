@@ -44,4 +44,4 @@
 
 ***
 ## Tasks Completed
-* User Stories (Jakob, Oct 10.)
+* User Stories (Jakob, Oct. 10)
