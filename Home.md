@@ -8,19 +8,26 @@
 
 ### Link to [User Stories](https://github.com/CMPUT301F24titans/titans-initiative/issues)
 
+***
+
 ## Meeting Information:
 
 ### Tuesday, Oct 1:
+> Meeting Topics
 * First meeting in-person.
 * Project Part 1 completed previous week.
 
+***
+
 ### Tuesday, Oct. 8:
+> Meeting Topics
 * Created UI Design Files using Figma.
 * Organized additional in-person meeting for Oct. 10 to complete Project Part 2 requirements.
 
 ***
 
 ### Thursday, Oct. 10:
+> Meeting Topics
 * UI Design (~30% Complete)
 * CRC Cards (~25% Complete)
 * User Stories (~90% Complete - populate in Github)
