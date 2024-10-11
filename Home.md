@@ -19,6 +19,12 @@
 * Organized additional in-person meeting for Oct. 10 to complete Project Part 2 requirements.
 
 ### Thursday, Oct. 10:
-* UI Design (MARK WHETHER COMPLETE OR NOT)
-* CRC Cards (MARK WHETHER COMPLETE OR NOT)
-* User Stories (MARK WHETHER COMPLETE OR NOT)
+* UI Design (~30% Complete)
+* CRC Cards (~25% Complete)
+* User Stories (~90% Complete - populate in Github)
+Action Items:
+* UI Design for Organizer (Jiahao)
+* CRC Cards (Sho)
+* UI Design for Admin (Jiaqi)
+* UI Design for Entrant (Jakob)
+* User Stories (Jakob)
