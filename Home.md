@@ -18,6 +18,8 @@
 * Created UI Design Files using Figma.
 * Organized additional in-person meeting for Oct. 10 to complete Project Part 2 requirements.
 
+***
+
 ### Thursday, Oct. 10:
 * UI Design (~30% Complete)
 * CRC Cards (~25% Complete)
