@@ -3,8 +3,12 @@
 ### Link to [Figma CRC Cards](https://www.figma.com/design/8epqu7D53Suj27sBGhuZJh/CRC-Cards?m=dev&t=vMaSTMMptovBf79G-1)
 ![](https://static.thenounproject.com/png/237522-200.png)
 
+***
+
 ### Link to [Figma UI Design](https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/Figma-basics?node-id=602-9&m=dev&t=0QShA6NKQKgEAPjW-1)
 ![](https://static.thenounproject.com/png/237522-200.png)
+
+***
 
 ### Link to [User Stories](https://github.com/CMPUT301F24titans/titans-initiative/issues)
 
@@ -37,3 +41,7 @@
 * UI Design for Admin (Jiaqi)
 * UI Design for Entrant (Jakob)
 * User Stories (Jakob)
+
+***
+## Tasks Completed
+* User Stories (Jakob, Oct 10.)
