@@ -22,7 +22,7 @@
 * UI Design (~30% Complete)
 * CRC Cards (~25% Complete)
 * User Stories (~90% Complete - populate in Github)
-Action Items:
+> Action Items:
 * UI Design for Organizer (Jiahao)
 * CRC Cards (Sho)
 * UI Design for Admin (Jiaqi)
