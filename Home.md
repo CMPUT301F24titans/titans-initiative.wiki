@@ -36,6 +36,8 @@
 ***
 
 ### Thursday, Oct. 10:
+> Meeting Summary
+* In-person meeting to discuss the overall plan for **UI Desig**n (i.e. How many screens for each user, what each screen consists of), **CRC Cards** (created all necessary cards, developed a list of collaborators for each card), and assigned priorities as a team for all **User Stories**.
 > Meeting Topics
 * UI Design (~30% Complete)
 * CRC Cards (~25% Complete)
@@ -50,3 +52,4 @@
 ***
 ## Tasks Completed
 * User Stories (Jakob, Oct. 10)
+* UI Design for Entrant Users (Jakob, Oct. 12)
