@@ -10,7 +10,7 @@
 
 ***
 
-> User Stories
+### User Stories
 * Issues page on [github](https://github.com/CMPUT301F24titans/titans-initiative/issues)
 
 ***
