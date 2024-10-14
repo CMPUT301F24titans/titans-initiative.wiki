@@ -1,8 +1,7 @@
 ## Planning
 
-### Link to [Figma CRC Cards](https://www.figma.com/design/8epqu7D53Suj27sBGhuZJh/CRC-Cards?m=dev&t=vMaSTMMptovBf79G-1)
-![](https://static.thenounproject.com/png/237522-200.png)
-
+### CRC Cards
+![Blank diagram](https://github.com/user-attachments/assets/4d060b97-24b6-40cc-bbd4-b329b032aeed)
 ***
 
 ### Link to [Figma UI Design](https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/Figma-basics?node-id=602-9&m=dev&t=0QShA6NKQKgEAPjW-1)
