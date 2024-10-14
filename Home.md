@@ -1,7 +1,7 @@
 ## Planning
 
 ### CRC Cards
-![Blank diagram](https://github.com/user-attachments/assets/4d060b97-24b6-40cc-bbd4-b329b032aeed)
+![CRC_Cards](https://github.com/user-attachments/assets/846aa202-6e2c-4007-8a83-b30c787b8b51)
 ***
 
 ### Link to [Figma UI Design](https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/Figma-basics?node-id=602-9&m=dev&t=0QShA6NKQKgEAPjW-1)
