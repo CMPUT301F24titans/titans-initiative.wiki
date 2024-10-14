@@ -53,3 +53,4 @@
 ## Tasks Completed
 * User Stories (Jakob, Oct. 10)
 * UI Design for Entrant Users (Jakob, Oct. 12)
+* crc Cards (Sho, Oct.14)
