@@ -6,9 +6,15 @@
 
 ### UI Design
 > Profile Creation
+
 > Entrant User
+
+
+![Entrant_UI_Design](https://github.com/user-attachments/assets/c0d6d62a-c24f-45de-8de2-08d0a5443632)
 > Organizer User
+
 > Administration User
+
 
 ***
 
