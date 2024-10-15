@@ -23,7 +23,7 @@
 ***
 
 ### User Stories
-* Issues page on [github](https://github.com/CMPUT301F24titans/titans-initiative/issues)
+* Captured in issues page on [github](https://github.com/CMPUT301F24titans/titans-initiative/issues)
 
 ***
 
