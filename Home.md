@@ -17,6 +17,9 @@
 ![Entrant_UI_Design](https://github.com/user-attachments/assets/c0d6d62a-c24f-45de-8de2-08d0a5443632)
 > Organizer User
 
+
+![Organizer_UI_Design](https://github.com/user-attachments/assets/b2ca5bca-7be3-432d-8d89-c8a805ebf453)
+
 > Administration User
 
 
