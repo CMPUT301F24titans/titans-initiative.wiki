@@ -71,3 +71,5 @@
 * CRC Card (Sho, Oct.14)
 * UI Design for Creating Profile (Jakob, Oct. 14)
 * UI Design for Organizer Users (Jiahao, Oct.14)
+* CRC CARD (Abisola, Oct.14)
+* UI Design for Entrant Users (Abisola Oct.14)
