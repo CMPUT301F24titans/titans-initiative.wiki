@@ -20,6 +20,8 @@
 > Administration User
 
 
+![Admin_UI_Design](https://github.com/user-attachments/assets/0ddc8978-1174-43d4-9b72-94594d58154f)
+
 ***
 
 ### User Stories
