@@ -9,7 +9,7 @@
 > Entrant User
 
 
-![Entrant_UI_Design](https://github.com/user-attachments/assets/826c51bd-ae4e-499b-93da-41d448b59f3c)
+![Entrant_UI_Design](https://github.com/user-attachments/assets/c56e1600-01a1-4294-bee1-a98740e45481)
 
 
 > Organizer User
