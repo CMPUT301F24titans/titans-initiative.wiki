@@ -67,3 +67,4 @@
 * User Stories (Jakob, Oct. 10)
 * UI Design for Entrant Users (Jakob, Oct. 12)
 * CRC Card (Sho, Oct.14)
+* UI Design for Creating Profile (Jakob, Oct. 14)
