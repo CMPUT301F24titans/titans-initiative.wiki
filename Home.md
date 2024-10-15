@@ -5,16 +5,13 @@
 ***
 
 ### UI Design
-> Profile Creation
-
-
-![Profile](https://github.com/user-attachments/assets/51427b8d-9916-40d0-9fc0-752ca4a412ed)
-
 
 > Entrant User
 
 
-![Entrant_UI_Design](https://github.com/user-attachments/assets/c0d6d62a-c24f-45de-8de2-08d0a5443632)
+![Entrant_UI_Design](https://github.com/user-attachments/assets/826c51bd-ae4e-499b-93da-41d448b59f3c)
+
+
 > Organizer User
 
 
