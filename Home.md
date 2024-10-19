@@ -65,6 +65,21 @@ https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/UI-Design?node-id=650-299&no
 * User Stories (Jakob)
 
 ***
+
+Friday, Oct. 18:
+
+> Meeting Summary
+* Jakob and Sho met in-person to discuss development for the Entrant user. Created an Android Studio project and uploaded it to Github. Below is the plan for development (subject to change).
+
+> Development Plan for Entrant User (in order of priority and only for Project Part 3):
+* Fragment design (xml)
+* Link fragments
+* Add fragment functionality (develop fragments)
+* Black box test cases
+* White box test cases
+* Review requirements
+
+***
 ## Tasks Completed
 * User Stories (Jakob, Oct. 10)
 * UI Design for Entrant Users (Jakob, Oct. 12)
