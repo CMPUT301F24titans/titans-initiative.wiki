@@ -80,6 +80,25 @@ https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/UI-Design?node-id=650-299&no
 * Review requirements
 
 ***
+
+### Tuesday, Oct. 22:
+
+> Meeting Summary
+* WHAT HAS BEEN DONE:
+* Planning complete.
+* New assignments complete (Entrant: Sho and Jakob, Organizer: Jiahao and Abisola, Admin: Jiaqi and Ahsan).
+* Little/no work has been completed for app so far.
+* ROADBLOCKS:
+* Jakob and Sho: Last week was time restrictive due to midterms, however, no roadblocks moving forward.
+* Jiahao and Abisola: Time restrictive this week due to midterm, plan to start development Thursday.
+* Jiaqi and Ahsan: (Not at meeting)
+* NEXT STEPS:
+* Jakob and Sho: To complete xml development for each screen in UI design for Entrant by Saturday. Determine which Issues, related to the Entrant user, to resolve in order.
+* Jiahao and Abisola: To setup meeting to delegate tasks for Organizer portion of app.
+* Jiaqi and Ahsan: (Not at meeting)
+
+
+***
 ## Tasks Completed
 * User Stories (Jakob, Oct. 10)
 * UI Design for Entrant Users (Jakob, Oct. 12)
