@@ -99,11 +99,30 @@ https://www.figma.com/design/mW4rMmk5kAB6rRTtEg6MVO/UI-Design?node-id=650-299&no
 
 
 ***
+
+### Saturday, Oct. 26:
+
+> Meeting Summary
+* Sho and Jakob met in-person to work on developing fragments for entrant user, all necessary fragments have been created and developed (may need changes in the future depending on future roadblocks).
+
+> Fragments Created:
+* Create Profile
+* Edit Profile
+* My Events
+* My Applications
+* Event Details
+* Application Accepted
+* Application Rejected
+* Submit Application Form
+
+***
+
 ## Tasks Completed
 * User Stories (Jakob, Oct. 10)
 * UI Design for Entrant Users (Jakob, Oct. 12)
 * CRC Card (Sho, Oct.14)
-* UI Design for Creating Profile (Jakob, Oct. 14)
+* UI Design for Creating Profile (Jakob, Oct. 14) ~ Note: added into the Entrant UI Design portion
 * UI Design for Organizer Users (Jiahao, Oct.14)
 * CRC CARD (Abisola, Oct.14)
-* UI Design for Entrant Users (Abisola Oct.14)
+* UI Design for Entrant Users (Abisola, Oct.14)
+* Development of Entrant User Fragments (Sho & Jakob, Oct. 26)
