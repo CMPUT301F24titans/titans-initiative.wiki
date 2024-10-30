@@ -3,14 +3,10 @@
 * First meeting in-person.
 * Project Part 1 completed previous week.
 
-***
-
 ## Tuesday, Oct. 8:
 > Meeting Topics
 * Created UI Design Files using Figma.
 * Organized additional in-person meeting for Oct. 10 to complete Project Part 2 requirements.
-
-***
 
 ## Thursday, Oct. 10:
 > Meeting Summary
@@ -26,8 +22,6 @@
 * UI Design for Entrant (Jakob)
 * User Stories (Jakob)
 
-***
-
 ## Friday, Oct. 18:
 
 > Meeting Summary
@@ -40,8 +34,6 @@
 * Black box test cases
 * White box test cases
 * Review requirements
-
-***
 
 ## Tuesday, Oct. 22:
 
@@ -58,9 +50,6 @@
 * Jakob and Sho: To complete xml development for each screen in UI design for Entrant by Saturday. Determine which Issues, related to the Entrant user, to resolve in order.
 * Jiahao and Abisola: To setup meeting to delegate tasks for Organizer portion of app.
 * Jiaqi and Ahsan: (Not at meeting)
-
-
-***
 
 ## Saturday, Oct. 26:
 
