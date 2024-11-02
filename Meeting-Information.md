@@ -77,3 +77,9 @@
 * Sho & Jakob refining Entrant UI design of fragments, plan to complete requirements US 01.01.01, US 01.01.02, US 01.02.01, and US 01.02.02 for next week.
 * Jiaqi & Ahsan to implement fragments for Admin fragments, plan to complete requirements US 03.04.01, US 03.05.01, US 03.06.01 for next week.
 * Jiahao & Abisola to finalize fragments for Organizer fragments, plan to complete US 02.01.01, US 02.02.01, US 02.01.02, US 02.05.02 for next week.
+
+## Friday, Nov. 1:
+> Meeting Summary:
+* Sho & Jakob met in-person to update UI design for Project Part 3.
+> What has been done:
+* Changed Admin user UI to match rest of app
