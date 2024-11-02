@@ -82,4 +82,6 @@
 > Meeting Summary:
 * Sho & Jakob met in-person to update UI design for Project Part 3.
 > What has been done:
-* Changed Admin user UI to match rest of app
+* Added a common homepage for all users of app.
+* Changed Admin user UI to match rest of app.
+* Changed homepage for Entrants and Organizers.
