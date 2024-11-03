@@ -15,6 +15,8 @@
 > Admin User
 ![Project Part 3 UI Design(Admin)](https://github.com/user-attachments/assets/0403b369-15e6-486f-bc69-a744619a0270)
 
+### Firebase
+* [link to Firebase](https://console.firebase.google.com/u/0/project/titans-initiative/overview?fb_gclid=Cj0KCQjwvpy5BhDTARIsAHSilykmgGED6PQv2PhS49WaH8X8PSrnNKA2jud8mcKxxIoqZhuqcDpiGicaAnWTEALw_wcB)
 
 ## Tasks Completed:
 * Development of Entrant User Fragments (Sho & Jakob, Oct. 26)
