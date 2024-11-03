@@ -4,7 +4,7 @@
 ***
 
 ### UI Design
-[https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1)
+* [link to Figma UI Design][https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1)
 > Entrant User
 ![Project Part 3 UI Design(Entrant)](https://github.com/user-attachments/assets/d4c5e31b-9ac1-4111-bc9c-89b6ad04bdb4)
 
