@@ -85,3 +85,11 @@
 * Added a common homepage for all users of app.
 * Changed Admin user UI to match rest of app.
 * Changed homepage for Entrants and Organizers.
+
+## Saturday, Nov. 2:
+> Meeting Summary:
+* Sho & Jakob met in-person to work on development of Entrant user.
+> What has been done:
+* All fragments finalized in Android Studio
+* Navigation between fragments has been developed and should be finalized by next meeting (Nov. 3)
+* Created classes for User, Waitlist, Event, EventArrayAdapter, and ProfileView.
