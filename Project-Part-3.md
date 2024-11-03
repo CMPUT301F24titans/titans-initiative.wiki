@@ -16,3 +16,5 @@ INSERT PIC
 
 ## Tasks Completed:
 * Development of Entrant User Fragments (Sho & Jakob, Oct. 26)
+* Updated UI Design (Sho & Jakob, Nov. 1)
+* Finalized the Entrant User Fragments in Android Studio (Sho & Jakob, Nov. 2)
