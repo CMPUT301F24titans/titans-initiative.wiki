@@ -93,3 +93,13 @@
 * All fragments finalized in Android Studio
 * Navigation between fragments has been developed and should be finalized by next meeting (Nov. 3)
 * Created classes for User, Waitlist, Event, EventArrayAdapter, and ProfileView.
+
+## Sunday, Nov. 3:
+> Meeting Summary:
+* Sho, Jiahao, and Jakob discussed and implemented firebase for project, refer below for more information.
+> Firebase Details:
+* Merged in main branch on github.
+* There will be 2 main collections: **Events** & **Users** 
+* **Events** will comprise of event_name, organizer, created_date, event_date, event_description, event_picture, QR code, waitlist[], final_waitlist[], enrolled[]
+* **Users** will comprise of name, email, phone_number, events[], applications[]
+* Note: The data in these collections is subject to change.
