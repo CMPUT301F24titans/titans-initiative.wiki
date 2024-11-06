@@ -103,3 +103,16 @@
 * **Events** will comprise of event_name, organizer, created_date, event_date, event_description, event_picture, QR code, waitlist[], final_waitlist[], enrolled[]
 * **Users** will comprise of name, email, phone_number, events[], applications[]
 * Note: The data in these collections is subject to change.
+
+## Tuesday, Nov. 5:
+> What has been done:
+* Sho & Jakob - updated UI design, implemented Firebase database and Firebase anonymous Authentication (US 01.07.01), navigation across all Entrant fragments.
+* Abisola & Jiahao - updated UI design, implemented functionality for Created Events and My Events.
+* Jiaqi & Ahsan - In-progress with US 03.04.01, US 03.05.01, US 03.06.01.
+.> Roadblocks:
+* Jiaqi & Ahsan awaiting on facility being created for US 03.07.01.
+> Next Steps:
+* Sho & Jakob - profile editing option (US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.03.03, US 01.04.03, and US 02.01.03.
+* Abisola & Jiahao - implement functionality for Create an Event, Delete Event, and Edit Event.
+* Jiaqi & Ahsan - finish implementation on US 03.04.01, US 03.04.01, US 03.06.01, and US 03.07.01.
+* Everyone to finish UML diagram and test cases (white box & black box).
