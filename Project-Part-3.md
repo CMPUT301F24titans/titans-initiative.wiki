@@ -22,3 +22,4 @@
 * Development of Entrant User Fragments (Sho & Jakob, Oct. 26)
 * Updated UI Design (Sho & Jakob, Nov. 1)
 * Finalized the Entrant User Fragments in Android Studio (Sho & Jakob, Nov. 2)
+* Finished requirements US 01.02.01, US 01.02.02, US 01.04.03, US 01.07.01, and US 02.01.03. All mentioned now require testing. (Jakob, Nov. 06)
