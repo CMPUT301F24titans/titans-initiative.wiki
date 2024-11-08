@@ -5,15 +5,9 @@
 
 ### UI Design
 * [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1)
-> Entrant User
-![Project Part 3 UI Design(Entrant)](https://github.com/user-attachments/assets/d4c5e31b-9ac1-4111-bc9c-89b6ad04bdb4)
+> App Storyboard
+![Project Part 3 UI Design](https://github.com/user-attachments/assets/2e96e229-8a66-405f-8dec-eedc8214edf1)
 
-> Organizer User
-![Project Part 3 UI Design(Organizer)](https://github.com/user-attachments/assets/b5e28044-c3cf-48c9-881b-1c321a63a2dd)
-
-
-> Admin User
-![Project Part 3 UI Design(Admin)](https://github.com/user-attachments/assets/0403b369-15e6-486f-bc69-a744619a0270)
 
 ### Firebase
 * [link to Firebase](https://console.firebase.google.com/u/0/project/titans-initiative/overview?fb_gclid=Cj0KCQjwvpy5BhDTARIsAHSilykmgGED6PQv2PhS49WaH8X8PSrnNKA2jud8mcKxxIoqZhuqcDpiGicaAnWTEALw_wcB)
