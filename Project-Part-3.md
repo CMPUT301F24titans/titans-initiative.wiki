@@ -1,6 +1,8 @@
 ## Planning
 
 ### UML Diagram
+![titans_initiative_UML drawio](https://github.com/user-attachments/assets/034d2f88-9144-402a-8f9c-a13f8e08ff1f)
+
 ***
 
 ### UI Design
