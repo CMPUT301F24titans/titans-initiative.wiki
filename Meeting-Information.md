@@ -116,3 +116,8 @@
 * Abisola & Jiahao - implement functionality for Create an Event, Delete Event, and Edit Event.
 * Jiaqi & Ahsan - finish implementation on US 03.04.01, US 03.04.01, US 03.06.01, and US 03.07.01.
 * Everyone to finish UML diagram and test cases (white box & black box).
+
+## Tuesday, Nov. 19:
+> Next steps: 
+* Sho & Jakob - 
+>
