@@ -119,5 +119,7 @@
 
 ## Tuesday, Nov. 19:
 > Next steps: 
-* Sho & Jakob - plan to do the requirement (US 01.01.02, US 01.01.01) on Thursday
+* Sho - plan to finish requirements (US 01.01.02, US 01.01.01) by EOD Thursday (to collaborate with Jakob).
+* Jakob - plan to finished requirements (US 03.01.01, US 03.02.01) by EOD Thursday (to collaborate with Sho). Will also plan to finish remaining unfinished admin requirements (US 03.01.02, US 03.03.01, US 03.03.02, US 03.07.01, US 03.06.01) by EOD Sunday.
+
 >
