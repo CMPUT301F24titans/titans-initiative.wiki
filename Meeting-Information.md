@@ -119,5 +119,5 @@
 
 ## Tuesday, Nov. 19:
 > Next steps: 
-* Sho & Jakob - 
+* Sho & Jakob - plan to do the requirement (US 01.01.02, US 01.01.01) on Thursday
 >
