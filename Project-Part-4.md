@@ -1,1 +1,19 @@
-fill in
+## Planning
+
+### UML Diagram
+[link to draw.io UML](https://drive.google.com/file/d/1BGqTP-kmKuI2fNTmo5weDmKvmd9bAaxp/view?usp=drive_link)
+![titans_initiative_UML drawio](https://github.com/user-attachments/assets/034d2f88-9144-402a-8f9c-a13f8e08ff1f)
+
+***
+
+### UI Design
+* [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1)
+> App Storyboard
+![Project Part 3 UI Design](https://github.com/user-attachments/assets/2e96e229-8a66-405f-8dec-eedc8214edf1)
+
+
+### Firebase
+* [link to Firebase](https://console.firebase.google.com/u/0/project/titans-initiative/overview?fb_gclid=Cj0KCQjwvpy5BhDTARIsAHSilykmgGED6PQv2PhS49WaH8X8PSrnNKA2jud8mcKxxIoqZhuqcDpiGicaAnWTEALw_wcB)
+
+## Tasks Completed:
+* Ability to delete events for admin implemented - US 03.01.01 (Jakob)
