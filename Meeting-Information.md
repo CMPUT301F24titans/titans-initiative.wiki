@@ -121,5 +121,7 @@
 > Next steps: 
 * Sho - plan to finish requirements (US 01.01.02, US 01.01.01) by EOD Thursday (to collaborate with Jakob).
 * Jakob - plan to finished requirements (US 03.01.01, US 03.02.01) by EOD Thursday (to collaborate with Sho). Will also plan to finish remaining unfinished admin requirements (US 03.01.02, US 03.03.01, US 03.03.02, US 03.07.01, US 03.06.01) by EOD Sunday.
-
->
+> Completed Previous Work Week:
+* Jakob - US 01.07.01, US 01.04.03, US 01.02.02, US 01.02.01, US 02.01.03, US 01.03.03, US 03.05.01, US 03.04.01
+> Roadblocks:
+* Jakob - no roadblocks on my end.
