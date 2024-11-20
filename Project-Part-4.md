@@ -16,4 +16,4 @@
 * [link to Firebase](https://console.firebase.google.com/u/0/project/titans-initiative/overview?fb_gclid=Cj0KCQjwvpy5BhDTARIsAHSilykmgGED6PQv2PhS49WaH8X8PSrnNKA2jud8mcKxxIoqZhuqcDpiGicaAnWTEALw_wcB)
 
 ## Tasks Completed:
-* Ability to delete events for admin implemented - US 03.01.01 (Jakob)
+* Ability to delete events for admin implemented - US 03.01.01 (Jakob, Nov. 20)
