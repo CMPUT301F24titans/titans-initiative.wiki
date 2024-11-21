@@ -17,3 +17,5 @@
 
 ## Tasks Completed:
 * Ability to delete events for admin implemented - US 03.01.01 (Jakob, Nov. 20)
+* Ability to create events (partial completion for US 02.01.01, need QR Code from Jiahao), hope to complete requirement later today in group meeting (Jakob, Nov. 21)
+* Ability to delete profiles for admin completed - US 03.02.01 (Jakob, Nov. 21)
