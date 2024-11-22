@@ -127,9 +127,9 @@
 * Jakob - no roadblocks on my end.
 
 ## Thursday, Nov. 21:
->> Meeting Summary:
+> Meeting Summary:
 * Sho, Jakob, and Jiahao met to discuss next steps for app development.
->> Next Steps:
+> Next Steps:
 * Jiahao - develop QR code (US 02.01.01) & ability to save QR code by Sunday.
 * Sho - develop ability for users to upload pictures, will implement all related user stories on Sunday as team.
 * Jakob - US 02.03.01 and notification related user stories. Plan to complete 02.03.01 by Sunday.
