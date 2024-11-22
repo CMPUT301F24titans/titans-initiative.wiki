@@ -125,3 +125,11 @@
 * Jakob - US 01.07.01, US 01.04.03, US 01.02.02, US 01.02.01, US 02.01.03, US 01.03.03, US 03.05.01, US 03.04.01
 > Roadblocks:
 * Jakob - no roadblocks on my end.
+
+## Thursday, Nov. 21:
+>> Meeting Summary:
+* Sho, Jakob, and Jiahao met to discuss next steps for app development.
+>> Next Steps:
+* Jiahao - develop QR code (US 02.01.01) & ability to save QR code by Sunday.
+* Sho - develop ability for users to upload pictures, will implement all related user stories on Sunday as team.
+* Jakob - US 02.03.01 and notification related user stories. Plan to complete 02.03.01 by Sunday.
