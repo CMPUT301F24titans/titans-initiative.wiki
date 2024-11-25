@@ -133,3 +133,17 @@
 * Jiahao - develop QR code (US 02.01.01) & ability to save QR code by Sunday.
 * Sho - develop ability for users to upload pictures, will implement all related user stories on Sunday as team.
 * Jakob - US 02.03.01 and notification related user stories. Plan to complete 02.03.01 by Sunday.
+
+## Sunday, Nov. 24:
+> Meeting Summary:
+* Sho, Jakob, Jiahao, and Abisola met in-person to get updates on what has been done as well as next steps.
+> What has been done:
+* Jakob - US 02.03.01, US 02.01.01 (ONLY did storing and creation of event in firebase/app, Jiahao did ALL work on QR code)
+* Sho - 
+* Jiahao - 
+* Abisola -
+> Next Steps:
+* Jakob - To complete user stories US 01.01.02, US 03.07.01, US 03.03.02 by Tuesday, Nov. 26
+* Jiahao - To complete user stories US 02.05.02 by Tuesday, Nov. 26
+* Sho - To complete image related user stories (US 01.03.01, US 01.03.02, US 02.04.02, US 02.04.01) by Tuesday, Nov 26
+* Abisola - Research on notifications in android studio so that we may finish notification-related user stories after Tuesday, Nov. 26
