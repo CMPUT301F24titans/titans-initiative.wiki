@@ -17,5 +17,7 @@
 
 ## Tasks Completed:
 * Ability to delete events for admin implemented - US 03.01.01 (Jakob, Nov. 20)
-* Ability to create events (partial completion for US 02.01.01, need QR Code from Jiahao), hope to complete requirement later today in group meeting (Jakob, Nov. 21)
 * Ability to delete profiles for admin completed - US 03.02.01 (Jakob, Nov. 21)
+* Ability to create events (Jiahao & Jakob, Nov. 25)
+* Delete facilities that violate app policy - US 03.07.01 (Jakob, Nov. 25)
+* Remove hashed QR code data - US 03.03.02 (Jakob, Nov. 25)
