@@ -147,3 +147,19 @@
 * Jiahao - To complete user stories US 02.05.02 by Tuesday, Nov. 26
 * Sho - To complete image related user stories (US 01.03.01, US 01.03.02, US 02.04.02, US 02.04.01) by Tuesday, Nov 26
 * Abisola - Research on notifications in android studio so that we may finish notification-related user stories after Tuesday, Nov. 26
+
+## Tuesday, Nov. 26:
+> What has been done:
+* Jakob - US 03.07.01, US 03.03.02
+* Jiahao - 
+* Sho - 
+* Abisola - 
+> Next Steps:
+* Jakob - To complete US 01.05.03, US 01.04.01, US 01.04.02, US 01.05.02, US 02.05.01, US 02.07.01, US 02.07.03, US 02.07.02 by Saturday, Nov. 30
+* Sho - To complete US 01.03.01, US 01.03.02, US 02.04.02, US 02.04.01, US 03.03.01, US 03.06.01, US 01.01.02 by Saturday, Nov. 30
+* Jiahao - To complete US 02.06.01, US 02.06.04, US 02.05.03, US 02.06.03, US 02.06.02, US 02.05.02 by Saturday, Nov. 30
+* Abisola - To complete white box and black box test cases by Saturday, Nov. 30
+> Roadblocks:
+* Jakob - No roadblocks on my end
+* Sho - Firebase Storage setup
+* Jiahao - No roadblocks
