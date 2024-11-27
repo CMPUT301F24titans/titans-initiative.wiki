@@ -150,8 +150,8 @@
 
 ## Tuesday, Nov. 26:
 > What has been done:
-* Jakob - US 03.07.01, US 03.03.02
-* Jiahao - 
+* Jakob - US 03.07.01, US 03.03.02, US 02.01.01 (Event Creation)
+* Jiahao - US 01.01.01, US 01.06.01, US 02.02.01, US 02.01.01 (QR Code), US 01.06.02,
 * Sho - 
 * Abisola - 
 > Next Steps:
