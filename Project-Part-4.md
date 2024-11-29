@@ -21,3 +21,4 @@
 * Ability to create events (Jiahao & Jakob, Nov. 25)
 * Delete facilities that violate app policy - US 03.07.01 (Jakob, Nov. 25)
 * Remove hashed QR code data - US 03.03.02 (Jakob, Nov. 25)
+* Organizer able to send notifications to users on waitlist - US 02.07.01 (Jakob, Nov. 28)
