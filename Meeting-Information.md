@@ -163,3 +163,15 @@
 * Jakob - No roadblocks on my end
 * Sho - Firebase Storage setup
 * Jiahao - No roadblocks
+
+## Saturday, Nov. 30:
+> What has been done:
+* Jakob - US 01.05.02, US 01.05.03, US 02.05.01, US 01.04.01, US 01.04.02, US 02.05.02 (with Jiahao), US 01.01.02, 02.07.01
+* Jiahao - US 02.05.02 (with Jakob)
+* Sho - US 01.03.01, US 02.04.01, US 03.06.01
+> Next Steps:
+* Jakob - US 02.07.03, US 02.07.02, US 01.05.01, US 02.02.02, US 02.02.03
+* Jiahao - US 02.06.01, US 02.06.04, US 02.06.03, US 02.05.03, US 02.06.02
+* Sho - US 01.03.02, US 02.04.02, US 03.03.01
+> Roadblocks:
+* Everyone - time but we will try our best!
