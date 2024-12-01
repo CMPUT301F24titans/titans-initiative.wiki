@@ -26,3 +26,4 @@
 * Organizer sets a lottery size for generating lottery and can generate lottery - US 02.05.02 (Jakob & Jiahao, Nov. 30)
 * Automatic notification (winners + losers) when generating lottery - US 01.04.01, US 01.04.02, US 02.05.01 (Jakob, Nov. 30)
 * User able to decline an event - US 01.05.03 (Jakob, Nov. 30)
+* User able to enroll in event - US 01.05.02 (Jakob, Nov. 30)
