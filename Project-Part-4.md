@@ -32,3 +32,4 @@
 * Automatic replacement from waitlist pool if entrant rejects - US 01.05.01 & US 02.05.03 (Jakob, Dec. 1)
 * Organizer able to cancel entrants in lottery list who have not enrolled in event yet - US 02.06.04 (Jakob, Dec. 1)
 * Organizer may choose to enable/disable geolocation for event - US 02.02.03 (Jakob, Dec. 1)
+* Organizer may view on a map where user joined from - US 02.02.02 (Jakob, Dec. 1)
