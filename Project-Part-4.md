@@ -23,3 +23,4 @@
 * Remove hashed QR code data - US 03.03.02 (Jakob, Nov. 25)
 * Organizer able to send notifications to users on waitlist - US 02.07.01 (Jakob, Nov. 28)
 * Entrant able to leave waitlist - US 01.01.02 (Jakob, Nov. 29)
+* Organizer sets a lottery size for generating lottery and can generate lottery - US 02.05.02 (Jakob & Jiahao, Nov. 30)
