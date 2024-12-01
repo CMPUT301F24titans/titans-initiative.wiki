@@ -29,3 +29,4 @@
 * User able to enroll in event - US 01.05.02 (Jakob, Nov. 30)
 * Organizer able to see cancelled entrants - US 02.06.02 (Jakob, Nov. 30)
 * Organizer able to send notifications to all lists of users (waitlist, lottery, enrolled, cancelled) - US 02.07.03 & US 02.07.02 (Jakob, Dec. 1)
+* Automatic replacement from waitlist pool if entrant rejects - US 01.05.01 & US 02.05.03 (Jakob, Dec. 1)
