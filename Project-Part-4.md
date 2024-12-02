@@ -9,7 +9,8 @@
 ### UI Design
 * [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/UI-Design?node-id=307-201&t=M31AiuABB62Z9Scw-1)
 > App Storyboard
-![Project Part 4 UI Design](https://github.com/user-attachments/assets/aed89833-93ed-4a24-a5bb-cbbadcbe0cd8)
+![Project Part 4 UI Design](https://github.com/user-attachments/assets/7609058f-67e8-4038-b901-eb3199131252)
+
 
 
 
