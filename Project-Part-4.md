@@ -34,3 +34,4 @@
 * Organizer may choose to enable/disable geolocation for event - US 02.02.03 (Jakob, Dec. 1)
 * Organizer may view on a map where user joined from - US 02.02.02 (Jakob, Dec. 1)
 * UML Diagram Completed (Jakob & Sho, Dec. 1)
+* App Complete! (Titans Team, Dec. 1)
