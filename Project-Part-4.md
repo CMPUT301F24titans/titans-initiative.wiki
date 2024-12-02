@@ -1,8 +1,7 @@
 ## Planning
 
 ### UML Diagram
-[link to draw.io UM](https://github.com/user-attachments/assets/eb145a58-0242-43f4-a3c8-260cad2bde1b)
-L]
+[link to draw.io UML](https://github.com/user-attachments/assets/eb145a58-0242-43f4-a3c8-260cad2bde1b)
 
 ***
 
