@@ -1,8 +1,8 @@
 ## Planning
 
 ### UML Diagram
-[link to draw.io UML](https://drive.google.com/file/d/1BGqTP-kmKuI2fNTmo5weDmKvmd9bAaxp/view?usp=drive_link)
-![titans_initiative_UML drawio](https://github.com/user-attachments/assets/034d2f88-9144-402a-8f9c-a13f8e08ff1f)
+[link to draw.io UM](https://github.com/user-attachments/assets/eb145a58-0242-43f4-a3c8-260cad2bde1b)
+L]
 
 ***
 
