@@ -9,10 +9,8 @@
 ### UI Design
 * [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/UI-Design?node-id=307-201&t=M31AiuABB62Z9Scw-1)
 > App Storyboard
-![Project Part 4 UI Design](https://github.com/user-attachments/assets/7609058f-67e8-4038-b901-eb3199131252)
-
-
-
+* [Project Part 4 UI Design]
+![UI Design](https://github.com/user-attachments/assets/685d1fea-8fa2-4f69-a517-6138df49f34b)
 
 ### Firebase
 * [link to Firebase](https://console.firebase.google.com/u/0/project/titans-initiative/overview?fb_gclid=Cj0KCQjwvpy5BhDTARIsAHSilykmgGED6PQv2PhS49WaH8X8PSrnNKA2jud8mcKxxIoqZhuqcDpiGicaAnWTEALw_wcB)
