@@ -7,9 +7,10 @@
 ***
 
 ### UI Design
-* [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/Untitled?node-id=0-1&t=UdAzzYL3p4Aak7YS-1)
+* [link to Figma UI Design](https://www.figma.com/design/jxxSPLUVO8f7av0Frnl8ga/UI-Design?node-id=307-201&t=M31AiuABB62Z9Scw-1)
 > App Storyboard
-![Project Part 3 UI Design](https://github.com/user-attachments/assets/2e96e229-8a66-405f-8dec-eedc8214edf1)
+![Project Part 4 UI Design](https://github.com/user-attachments/assets/aed89833-93ed-4a24-a5bb-cbbadcbe0cd8)
+
 
 
 ### Firebase
