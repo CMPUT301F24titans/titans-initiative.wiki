@@ -33,3 +33,4 @@
 * Organizer able to cancel entrants in lottery list who have not enrolled in event yet - US 02.06.04 (Jakob, Dec. 1)
 * Organizer may choose to enable/disable geolocation for event - US 02.02.03 (Jakob, Dec. 1)
 * Organizer may view on a map where user joined from - US 02.02.02 (Jakob, Dec. 1)
+* UML Diagram Completed (Jakob & Sho, Dec. 1)
